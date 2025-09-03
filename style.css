@@ -1,0 +1,245 @@
+html{
+    height: 100%;
+}
+
+
+body{
+    font-family: Cambria;
+    
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.body-home {
+    background-image: url(images/background-logo.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.body-meals {
+    background-image: url(images/background-logo-2.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+
+/*************HOME PAGE******************/
+
+
+#home-logo-text {
+    width: auto;
+    display: block;
+    margin: auto;
+    padding: 25px;
+}
+
+/*************HOME PAGE MENU************/
+
+
+.home-menu-item {
+    text-decoration:none;
+    text-transform: uppercase;
+    
+    color:white;
+    font-size: 25px;
+    font-weight: bold;
+    text-align:center;
+    border: 5px solid white;
+    
+    display:block;
+    margin:auto;
+    margin-bottom: 10px;
+    width: 80%;
+}
+/*************HEADER********************/
+
+.header {
+    background-color: #fcdf3b;
+    
+    width: 100%;
+    height: 50px;
+    top: 0;
+    
+    position: fixed;
+    overflow: hidden;
+    
+    text-align-last: center;
+}
+
+.header i {
+    float: left;
+    padding: 17px 0 0 17px;
+    color: white;
+}
+
+.header img {
+    width: 150px;
+    padding-top: 14px;
+    padding-right: 25px;
+}
+
+
+/******************MEALS PAGE**************/
+
+#meals {
+    padding-top: 50px;
+}
+
+/******************MEALS PAGE MENU*********/
+    
+.meals-list a {
+    text-decoration: none;
+}
+
+.meals-list-item {
+    border: 5px solid white;
+    margin: 10px;
+}
+
+.meals-list-item h1 {
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    padding-left: 10px;
+} 
+
+.meals-list-item i {
+    float: right;
+    color: #1a1a1a;
+    padding-right: 10px;
+}
+  
+.meals-list-item p {
+    font-size: 15px;
+    font-style: italic;
+    color: #fcdf3b;
+    margin-top: -7px;
+    padding-left: 10px;
+}
+
+
+/******************MENU DETAILS************/
+    
+.menu-details img {
+    width: 100%;
+}   
+
+.menu-details h1 {
+    font-size: 25px;
+    text-align: center;
+    border: 5px solid #1a1a1a;
+    margin: 10px;
+    padding: 5px;
+}
+  
+.menu-details-breakdown h2 {
+    font-size: 25px;
+    text-align: center;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+
+.menu-details-breakdown p {
+    font-size: 20px;
+    text-align:center;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+    
+/*************CUSTOM CHECKBOXES********************/
+
+.hidden-checkbox {
+  display: none;
+}
+
+
+.custom-checkbox {
+  cursor: pointer; 
+  font-size: 20px; 
+  display: inline-block; 
+}
+
+
+.custom-checkbox .fa-solid {
+  display: none;
+}
+
+.hidden-checkbox:checked + .custom-checkbox .fa-solid {
+  display: inline-block;
+}
+
+.hidden-checkbox:checked + .custom-checkbox .fa-regular {
+  display: none;
+}
+
+    .custom-checkbox {
+        display: flex;
+        justify-content: center;
+        align-items:center;
+        
+    }
+
+/*****************SPECIAL REQUESTS BOX************/
+
+.form-container {
+    background-color: #fcdf3b;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 97%;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+form input[type="text"] {
+    width: calc(100% - 22px); 
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+
+form input[type="text"]:focus {
+    border-color: #1a1a1a;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/***********PLACE ORDER BUTTON*************/
+
+.button-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #1a1a1a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  border: 1px solid #fcdf3b;
+}
+
+.button-link:hover {
+  background-color: #fcdf3b;
+  border-color: #1a1a1a;
+}
+
+
+/*******************RESPONSIVE APP**************/
+
+@media only screen and (min-width: 1000px) {
+
+}
